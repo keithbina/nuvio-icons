@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Nuvio Final Covers</title>
+<style>body{background:#000;color:#fff;font-family:system-ui;margin:0;padding:24px}h1{text-align:center}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;max-width:1200px;margin:auto}.card{background:#111;border-radius:12px;padding:12px}img{width:100%;border-radius:8px}h2{margin:10px 0}a{color:#8ab4ff;display:block;margin:4px 0;word-break:break-all;font-size:13px}button{background:#222;color:#fff;border:1px solid #444;border-radius:8px;padding:8px 12px;cursor:pointer}</style></head><body>
+<h1>Nuvio Final Covers</h1><div class=grid id=g></div>
+<script>
+const base='https://raw.githubusercontent.com/keithbina/nuvio-icons/main/';
+const covers=[['Action','Action_Final'],['Adventure','Adventure_Final'],['Animation','Animation_Final'],['Comedy','Comedy_Final'],['Crime','Crime_Final'],['Documentary','Documentary_Final2'],['Drama','Drama_Final'],['Fantasy','Fantasy_Final3'],['History','History_Final3'],['Horror','Horror_Final1'],['Martial Arts','MartialArts_Final3'],['Mystery','Mystery_Final'],['Romance','Romance_Final'],['Rom-Coms','RomComs_Final'],['Sci-Fi','SciFi_Final'],['Stand-Up','StandUp_Final'],['Superhero','Superhero_Final'],['Thriller','Thriller_Final'],['War','War_Final'],['Western','Western_Final']];
+document.getElementById('g').innerHTML=covers.map(([n,p])=>`<div class=card><img loading=lazy src="${base}${p}_640x364_OLED_Sharp.gif"><h2>${n}</h2><a href="${base}${p}_FirstFrame_640x364.png">Still</a><a href="${base}${p}_640x364_OLED_Sharp.gif">GIF</a></div>`).join('');
+</script></body></html>
