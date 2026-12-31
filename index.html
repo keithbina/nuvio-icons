@@ -184,7 +184,7 @@
         var frame = document.createElement("div");
         frame.className = "frame";
         var img = document.createElement("img");
-        img.src = "assets/" + (reduceMotion ? stillFile(prefix) : gifFile(prefix));
+        img.src = BASE + (reduceMotion ? stillFile(prefix) : gifFile(prefix));
         img.alt = name + " animated Nuvio cover";
         img.width = 640; img.height = 364;
         img.decoding = "async";
